@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+
+    <title>01-Intro</title>
+
+    <link rel="stylesheet" href="../dist/reset.css" />
+    <link rel="stylesheet" href="../dist/reveal.css" />
+    <!-- <link rel="stylesheet" href="dist/theme/white.css"> -->
+    <link rel="stylesheet" href="../dist/theme/beige.css" />
+    <link rel="stylesheet" href="assets/custom.css" />
+
+    <!-- Theme used for syntax highlighted code -->
+    <!-- <link rel="stylesheet" href="//unpkg.com/@catppuccin/highlightjs@1.0.1/css/catppuccin-latte.css"> -->
+    <!-- <link rel="stylesheet" href="//unpkg.com/@catppuccin/highlightjs@1.0.1/css/catppuccin-macchiato.css"> -->
+    <link
+      rel="stylesheet"
+      href="../plugin/highlight/catppuccin-macchiato.css"
+    />
+    <!-- <link rel="stylesheet" href="plugin/highlight/monokai.css"> -->
+    <!-- <link rel="stylesheet" href="plugin/highlight/code_highlight.css"> -->
+  </head>
+
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <h1>AMOS</h1>
+          <h3>Autonome Mobile Systeme</h3>
+          <p>Yannik Brändle - SoSe26</p>
+          <p>TH Bingen</p>
+        </section>
+        <section>
+          <h3>Kontaktdaten</h3>
+          <ul class="naked">
+            <li>Yannik Brändle</li>
+            <li>Mail & MS Teams: <b>y.braendle@th-bingen.de</b></li>
+            <li>Büro: 1-301 (öfters im KI/Robotik Labor 3-115)</li>
+            <li>Sprechstunden: Termin via mail</li>
+          </ul>
+        </section>
+        <section>
+          <section>
+            <h3>Kursinfos</h3>
+            <ul class="naked">
+              <li>OLAT Kurs:</li>
+              <li>
+                <a href="https://olat.vcrp.de/auth/RepositoryEntry/5172035996"
+                  >https://olat.vcrp.de/auth/RepositoryEntry/5172035996</a
+                >
+              </li>
+              <li>Wichtige Infos via OLAT Mitteilung und E-Mail</li>
+              <li>
+                Gruppeneinteilung in OLAT bis spätestens <b>(zwei Wochen)</b>
+              </li>
+            </ul>
+            <img
+              src="assets/slide01/olat_qr_code.png"
+              alt="OLAT QR Code"
+              width="30%"
+              class="pixelated"
+            />
+          </section>
+          <section>
+            <ul class="naked">
+              <li class="fragment">Folien:</li>
+              <li class="fragment">
+                (kommt später)
+                <a href="https://ki.inf.th-bingen.de/"
+                  >https://ki.inf.th-bingen.de/</a
+                >
+              </li>
+              <li class="fragment">Gemacht mit <code>Reveal.js</code></li>
+            </ul>
+          </section>
+        </section>
+        <section>
+          <h3>Kursziel</h3>
+          <ul>
+            <li class="fragment">
+              Grundlagenwissen von Robotik (Sensoren, Aktoren, Algorithmen, ...)
+            </li>
+            <li class="fragment">
+              Anwendung der Godot Game Engine als Simulator
+            </li>
+            <li class="fragment">
+              Anlernen einer KI mit Reinforcement Learning "von null"
+            </li>
+            <li class="fragment">
+              Übersetzung von Simulator zu echten Roboter ("Sim2Real" mit
+              Turtlebot3 Platform)
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h3>Modulablauf</h3>
+          <ul>
+            <li class="fragment">Vorlesung &mdash; erste Semesterhälfte:</li>
+            <ul>
+              <li class="fragment">Einmal pro Woche vor Ort VL</li>
+              <li class="fragment">Später stattdessen Projektbetreuung</li>
+            </ul>
+            <li class="fragment">Übungen zu der Vorlesung</li>
+            <ul>
+              <li class="fragment">
+                Übungsaufgaben um das Thema besser kennenzulernen
+              </li>
+              <li class="fragment">Erste Schritte ins Projekt</li>
+            </ul>
+            <li class="fragment">
+              Projekt (Prüfungsleistung) &mdash; zweite Semesterhälfte
+            </li>
+            <ul>
+              <li class="fragment">Projekt in 1-2er Gruppen</li>
+              <li class="fragment">
+                Vorgegebene Meilensteine mit RL auf Turtlebot umsetzen
+              </li>
+            </ul>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Modultermine</h3>
+          <ul>
+            <li class="fragment">Gruppenfindung bis 09.04.26</li>
+            <li class="fragment">Vorlesungstermine Donnerstags</li>
+            <ul>
+              <li class="fragment">4. Block: 14:30-16:00</li>
+              <li class="fragment">in: 5-304</li>
+            </ul>
+            <li class="fragment">Übungstermine Montags</li>
+            <ul>
+              <li class="fragment">2. Block 10:00-11:30</li>
+              <li class="fragment">in: L3-115 (Marx' KI + Robotik Labor)</li>
+            </ul>
+            <li class="fragment">Ca. Hälfte Semester Projektstart</li>
+          </ul>
+        </section>
+        <!-- <section>
+          <img
+            class="r-stretch no-gap"
+            src="assets/Hochschulkalender_ws25_26.png"
+            alt="Hochschulkalenderplan"
+          />
+          <div>
+            <span style="color: #00ff75">■</span>Grün == Normalbetrieb |
+            <span style="color: #ffd800">■</span>Gelb == Projekttermine
+          </div>
+        </section> -->
+
+        <section>
+          <h3>Wer bin ich?</h3>
+          <ul>
+            <li class="fragment">Yannik Brändle</li>
+            <li class="fragment">Ausbildung als FISI</li>
+            <li class="fragment">B-IN + M-IN an der TH Bingen</li>
+            <li class="fragment">
+              Seit 01.10.2024 Wissenschaftlicher Mitarbeiter "KI" an der TH
+            </li>
+            <li class="fragment">
+              Aktiv in der Spieleentwicklung seit Juli 2022
+            </li>
+            <li class="fragment">Bachelorarbeit mit Computer Vision</li>
+            <li class="fragment">
+              Masterarbeit mit Unitree Go1 Quadruped Roboterhund
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h4 class="no-gap">"Verbal training of a robot dog"</h4>
+          <video
+            data-autoplay
+            loop
+            src="assets/slide01/Run_example_MUTE.mp4"
+            width="93%"
+          ></video>
+        </section>
+        <section>
+          <h4>Turtlebot - drive to target</h4>
+          <video
+            data-autoplay
+            loop
+            src="assets/slide01/tdriver_model.mp4"
+            width="80%"
+          ></video>
+        </section>
+        <section>
+          <h4>Turtlebot - push ball to target</h4>
+          <video
+            data-autoplay
+            loop
+            src="assets/slide01/pusher_lerp.mp4"
+            width="80%"
+          ></video>
+        </section>
+        <section>
+          <h4>Turtlebot - Chase ball Sim2Real</h4>
+          <video
+            data-autoplay
+            loop
+            src="assets/slide01/Ball_chase_demo_cut.mp4"
+            width="80%"
+          ></video>
+        </section>
+        <section>
+          <h3>
+            Definition <span style="text-decoration: underline">Roboter</span>:
+          </h3>
+          <blockquote>
+            Ein Roboter ist eine technische Apparatur, die üblicherweise dazu
+            dient, dem Menschen häufig wiederkehrende oder gefährliche
+            mechanische Arbeit abzunehmen. Sie können sowohl ortsfeste als auch
+            mobile Maschinen sein. Roboter werden von Computerprogrammen
+            gesteuert.
+          </blockquote>
+          <p>(Wikipedia)</p>
+        </section>
+        <section>
+          <h3>
+            Definition <span style="text-decoration: underline">KI</span>:
+          </h3>
+          <blockquote>
+            Künstliche Intelligenz (KI) [...] bezeichnet im weitesten Sinne
+            computerbasierte Systeme, die ihre (virtuelle oder reale) Umgebung
+            analysieren können, um daraus relevante Informationen zu
+            abstrahieren, welche sie nutzen, um Entscheidungen zu treffen, die
+            ihre Chance erhöhen, definierte Ziele zu erreichen.
+          </blockquote>
+          <p>(Wikipedia)</p>
+        </section>
+        <section>
+          <h4>Grade der Autonomie: Autonomes Fahren</h4>
+          <ul>
+            <li>
+              1: Assistiertes Fahren &rarr; Simple Assistenzsysteme, Lenkung
+              durch Mensch
+            </li>
+            <li>2: Teilautomatisiterts Fahren &rarr; zB. Spurhalteassistenz</li>
+            <li>
+              3: Hochautomatisiertes Fahren &rarr; Auto kann zeitweise komplett
+              die Fahraufgabe übernehmen
+            </li>
+            <li>
+              4: Vollautomatisiertes Fahren &rarr; Fahrer kann die Fahraufgabe
+              komplett abgeben
+            </li>
+            <li>
+              5: Autonomes Fahren &rarr; Es gibt keinen "Fahrer" mehr, nur noch
+              Passagiere
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h4>Grade der Autonomie: NASA</h4>
+          <ul>
+            <li>
+              1: The computer does not assist in or perform ranking tasks. Human
+              must do it all.
+            </li>
+            <li>...</li>
+            <li>
+              3: Both human and computer perform ranking tasks, the result from
+              the human are considered prime.
+            </li>
+            <li>
+              4: Both human and computer perform ranking tasks, the results from
+              the computer are considered prime.
+            </li>
+            <li>...</li>
+            <li>
+              8: The computer performs ranking tasks. The computer performs
+              final ranking, but does not dispaly results to the human.
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h4>Training durch Simulation</h4>
+          <ul>
+            <li>Training von Neuronalen Netzen erfordert viele Daten</li>
+            <li>Reinforcement Learning erfodert umso mehr "ausprobieren"</li>
+            <li>Daten Sammlung aufwändig</li>
+            <ul>
+              <li>Manueller Reset der Umgebung</li>
+              <li>Batteriewechsel</li>
+              <li>Schäden am Roboter (zB. durch Stürze)</li>
+            </ul>
+            <li>Deswegen: Simulation</li>
+            <ul>
+              <li>Nicht perfekte Repräsentation der Realität</li>
+              <li>Wird durch enorm viele Daten ausgeglichen</li>
+            </ul>
+          </ul>
+        </section>
+        <section>
+          <h4>Quadruped "Learning to Walk" ETH Zürich</h4>
+          <video
+            data-autoplay
+            loop
+            src="assets/slide01/walk_sim_eth_zuerich.mp4"
+            width="80%"
+          ></video>
+        </section>
+        <section>
+          <h2>FIN</h2>
+        </section>
+      </div>
+    </div>
+
+    <script src="../dist/reveal.js"></script>
+    <script src="../plugin/notes/notes.js"></script>
+    <script src="../plugin/markdown/markdown.js"></script>
+    <script src="../plugin/highlight/highlight.js"></script>
+
+    <script>
+      // More info about initialization & config:
+      // - https://revealjs.com/initialization/
+      // - https://revealjs.com/config/
+
+      Reveal.initialize({
+        width: 1280,
+        height: 720,
+        margin: 0.04,
+        hash: true,
+        pdfSeparateFragments: false,
+        slideNumber: "c",
+        highlight: {
+          highlightLanguages: true,
+          beforeHighlight: (hljs) => {
+            hljs.registerLanguage("gdscript", function () {
+              "use strict";
+              return {
+                keywords: {
+                  // Core language keywords (Godot 4)
+                  keyword:
+                    "class class_name extends is func signal static const enum var " +
+                    "breakpoint if elif else for while match continue pass return break " +
+                    "in as await and or not self super void ",
+
+                  // Annotations
+                  meta:
+                    "@export @onready @rpc @icon @tool @warning_ignore " +
+                    "@deprecated @must_use @static_unload",
+
+                  // Literals & constants
+                  literal: "true false null",
+
+                  // Built-in constants
+                  variable: "PI TAU INF NAN ",
+
+                  // Built-in functions (Godot 4, GDScript 2.0)
+                  built_in:
+                    "abs acos acosh asin asinh atan atanh atan2 bytes_to_var ceil char clamp " +
+                    "conj cos cosh cbrt db_to_linear deg_to_rad dict_to_inst ease exp expm1 " +
+                    "floor fmod fposmod hash inst_to_dict instance_from_id inverse_lerp " +
+                    "is_equal_approx is_finite is_inf is_instance_valid is_nan is_zero_approx " +
+                    "len lerp lerpf lerp_angle linear_to_db load log log2 max min move_toward " +
+                    "nearest_po2 ord parse_json polar_to_cartesian posmod pow preload print " +
+                    "print_debug print_stack printerr printraw prints printt push_error push_warning " +
+                    "rad_to_deg rand_from_seed rand_seed randf randi randomize range round seed " +
+                    "sign sin sinh smoothstep sqrt step_decimals stepify str str_to_var tan tanh " +
+                    "to_json type_exists typeof validate_json var_to_bytes var_to_str weakref " +
+                    "wrapf wrapi ",
+
+                  // Engine types
+                  type:
+                    "String Array Dictionary Vector2 Vector2i Vector3 Vector3i Vector4 Rect2 Rect2i " +
+                    "Color Node Node2D CharacterBody2D RigidBody2D StaticBody2D Area2D " +
+                    "CollisionShape2D CollisionPolygon2D Sprite2D AnimatedSprite2D TileMap " +
+                    "Camera2D NavigationRegion2D CanvasItem Control Button Label LineEdit TextEdit " +
+                    "Container Panel TextureRect GridContainer VBoxContainer HBoxContainer " +
+                    "SceneTree Resource PackedScene AnimationPlayer AnimationTree Timer Tween " +
+                    "Shader ShaderMaterial Mesh MeshInstance3D Camera3D Light3D WorldEnvironment " +
+                    "AudioStreamPlayer2D AudioStreamPlayer3D Input Event File PackedByteArray " +
+                    "RID Callable Signal Variant",
+                },
+
+                contains: [
+                  hljs.HASH_COMMENT_MODE,
+                  hljs.NUMBER_MODE,
+
+                  // Strings (multi-line and single)
+                  {
+                    className: "string",
+                    begin: '"""',
+                    end: '"""',
+                    relevance: 10,
+                  },
+                  hljs.QUOTE_STRING_MODE,
+
+                  // Functions
+                  {
+                    className: "title function_",
+                    beginKeywords: "func",
+                    end: /:/,
+                    excludeEnd: true,
+                    contains: [hljs.UNDERSCORE_TITLE_MODE],
+                  },
+
+                  // Classes
+                  {
+                    className: "title class_",
+                    beginKeywords: "class",
+                    end: /:/,
+                    excludeEnd: true,
+                    contains: [hljs.UNDERSCORE_TITLE_MODE],
+                  },
+
+                  // Annotations (@something)
+                  {
+                    className: "meta",
+                    begin: /@[A-Za-z_]\w*/,
+                  },
+
+                  // .new() and method calls
+                  {
+                    className: "built_in",
+                    begin: /\.\s*[A-Za-z_]\w*\s*(?=\()/,
+                    relevance: 0,
+                  },
+                ],
+              };
+            });
+          },
+        },
+        // Learn about plugins: https://revealjs.com/plugins/
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
+    </script>
+  </body>
+</html>

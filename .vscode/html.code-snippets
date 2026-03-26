@@ -1,0 +1,42 @@
+{
+  "reveal video exc": {
+    "prefix": "videx", 
+    "body": [
+            "<video",
+            "data-autoplay",
+            "controls",
+            "src=\"${1:}\"",
+            "width=\"80%\"",
+            "></video>",
+    ],
+    "description": "Creates a revealjs video for exercise"
+  },
+    "reveal video slides": {
+    "prefix": "vidsl", 
+    "body": [
+            "<video",
+            "data-autoplay",
+            "loop",
+            "src=\"${1:}\"",
+            "width=\"80%\"",
+            "></video>",
+    ],
+    "description": "Creates a revealjs video for slides"
+  },
+  "godot code block":{
+    "prefix": "gdcode",
+    "body": [
+        "<pre>",
+        "\t<code class=\"language-gdscript\">${1}</code>",
+        "</pre>"
+    ]
+  },
+  "godot shader_block":{
+    "prefix": "gdshader",
+    "body": [
+        "<pre>",
+        "\t<code class=\"language-glsl\">${1}</code>",
+        "</pre>"
+    ]
+  }
+}
